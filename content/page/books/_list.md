@@ -9,6 +9,7 @@ approximate at best. Dates are dates finished reading. The language of the descr
 
 | Book finished | Author | Title | Year |
 |:--------------|:------------------------|:----------------------------------------------------------|-----:|
+| 2026-12-06 | Thomas Bernhard | ["_Verstörung_"](verstoerung.html)                                       | 1967 |
 | 2026-11-24 | Thomas Bernhard | ["_Holzfällen: Eine Erregung_"](holzfaellen.html)                                       | 1984 |
 | 2026-11-15 | Thomas Bernhard | ["_Heldenplatz_"](heldenplatz.html)                                       | 1988 |
 | 2026-11-12    | Tonio Schachinger      | ["_Echtzeitalter_"](echtzeitalter.html)                              | 2023 |
