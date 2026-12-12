@@ -1,6 +1,6 @@
 ---
 title: "Die Tage zwischen früher und jetzt"
-url: "/books/die-tage-zwischen-fruher-und-jetzt.html"
+url: "/books/die-tage-zw-fruher-und-jetzt.html"
 date: "2026-10-05"
 ---
 # Lorenz Langenegger, 2026
