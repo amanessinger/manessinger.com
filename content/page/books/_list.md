@@ -9,6 +9,7 @@ approximate at best. Dates are dates finished reading. The language of the descr
 
 | Book finished | Author | Title | Year |
 |:-------|:---------|:------------------|-----:|
+| 2026-12-12 | Wolfgang Herrndorf | ["_Bilder deiner großen Liebe_"](bilder-deiner-grossen-liebe.html) |2013 |
 | 2026-12-12 | Wolfgang Herrndorf | ["_Tschick_"](tschick.html) |2011 |
 | 2026-12-06 | Thomas Bernhard | ["_Verstörung_"](verstoerung.html) |1967 |
 | 2026-11-24 | Thomas Bernhard | ["_Holzfällen: Eine Erregung_"](holzfaellen.html) |1984 |
