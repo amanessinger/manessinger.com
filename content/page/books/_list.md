@@ -9,6 +9,7 @@ approximate at best. Dates are dates finished reading. The language of the descr
 
 | Book finished | Author | Title | Year |
 |:-------|:---------|:------------------|-----:|
+| 2026-12-21 | Bonnie Garmus | ["_Lessons in Chemistry_"](lessons-in-chemistry.html) |2022 |
 | 2026-12-12 | Wolfgang Herrndorf | ["_Bilder deiner großen Liebe_"](bilder-deiner-grossen-liebe.html) |2013 |
 | 2026-12-12 | Wolfgang Herrndorf | ["_Tschick_"](tschick.html) |2011 |
 | 2026-12-06 | Thomas Bernhard | ["_Verstörung_"](verstoerung.html) |1967 |
